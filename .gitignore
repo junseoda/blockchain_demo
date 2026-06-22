@@ -5,3 +5,14 @@ dist
 .vercel
 vite-dev.*.log
 .DS_Store
+
+# Build and generated artifacts
+artifacts/
+cache/
+typechain-types/
+*.tsbuildinfo
+
+# Local reports and class materials
+*.docx
+*.pptx
+*.pdf
